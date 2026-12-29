@@ -16,6 +16,6 @@
 ### Главное, на что смотреть
 
 **[QA Grimoire](https://github.com/OrthodoxKeira/QA_grimoire)** — моя база знаний + практические кейсы  
-Там можно посмотреть, как я оформляю артефакты и как подхожу к тестированию.
+Там можно что учу и как применяю.
 
-Пиши в Telegram: [@Keira314](https://t.me/Keira314)
+Telegram: [@Keira314](https://t.me/Keira314)
